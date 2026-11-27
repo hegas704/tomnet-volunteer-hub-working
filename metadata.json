@@ -1,0 +1,6 @@
+{
+  "name": "TOMNET Seniors Volunteering Hub",
+  "description": "Stage 1 intake questionnaire for the TOMNET Seniors Volunteering Hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
